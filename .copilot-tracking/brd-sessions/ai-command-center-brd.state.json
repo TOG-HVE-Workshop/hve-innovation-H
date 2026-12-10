@@ -1,0 +1,89 @@
+{
+  "brdFile": ".copilot-tracking/brd-sessions/ai-command-center-brd.md",
+  "lastAccessed": "2026-12-10T11:57:38+08:00",
+  "currentPhase": "human-review",
+  "questionsAsked": [
+    "business-problem",
+    "affected-stakeholders",
+    "measurable-outcomes",
+    "scope",
+    "non-goals",
+    "business-rules",
+    "constraints",
+    "risks",
+    "assumptions",
+    "dependencies",
+    "unresolved-questions"
+  ],
+  "answeredQuestions": {
+    "business-problem": "Consolidate portfolio information and improve visibility, risk detection, controlled recommendations, scenario comparison, and executive reporting.",
+    "affected-stakeholders": "Portfolio leaders, portfolio and project managers, data owners and stewards, analysts, product and engineering teams, security/privacy/legal, and incident/change authorities.",
+    "measurable-outcomes": "No approved baselines or targets are available; outcome areas are retained without invented metrics.",
+    "scope": "Approved structured data intake, deterministic calculations, grounded recommendations, D0-D3 routing, sandboxed scenarios, role views, and assurance controls.",
+    "non-goals": "Autonomous decisions or write-back, prohibited actions, unapproved public AI use, confidential-data fine-tuning, individual employment decisions, external market analysis.",
+    "business-rules": "Deterministic calculation, human authority, evidence grounding, source controls, quarantine, least privilege, and auditability.",
+    "constraints": "Draft governance documents require formal approval; named authorities and approved sources are unresolved.",
+    "risks": "Stale data, unsupported AI, unclear authority, incomplete incident controls, change or model drift, and production write-back.",
+    "assumptions": "Structured sources are suitable, an MVP source set can be approved, and organizational roles can enforce the governance model.",
+    "dependencies": "Source owners, KPI baselines, governance approval, named approvers, architecture, security/privacy review, funding, and rollout decisions.",
+    "unresolved-questions": "MVP sources, baselines, funding, current-state measurement, rollout, named authorities, architecture, and incident targets."
+  },
+  "referencesProcessed": [
+    {
+      "file": ".copilot-tracking/research/workshop-input/session-context.md",
+      "status": "analyzed",
+      "keyFindings": "Use case, target roles, approved evidence boundary, and workshop output roots"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/businesstruth.txt",
+      "status": "analyzed",
+      "keyFindings": "Five core capabilities and example what-if decisions"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/sops/AI_Command_Center_Standard_Operating_Procedures.docx",
+      "status": "analyzed",
+      "keyFindings": "SOP-01 through SOP-11 operating controls and evidence-gated procedures"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/process-diagrams/AI_Command_Center_Process_Diagrams.docx",
+      "status": "analyzed",
+      "keyFindings": "Minimum controlled flows for intake, AI oversight, simulation, change, incidents, access, and governance"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/policies/AI_Command_Center_Governance_Policies.docx",
+      "status": "analyzed",
+      "keyFindings": "Internal scope, operating principles, D0-D3 authority, RACI, and P-01-P-12 controls"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/ai-command-center-context-research.md",
+      "status": "analyzed",
+      "keyFindings": "Evidence-backed findings, alternatives, unresolved decisions, and planning readiness"
+    }
+  ],
+  "nextActions": [
+    "Obtain qualified-human review.",
+    "Approve or revise unresolved KPI, source, authority, funding, and architecture decisions.",
+    "Replace unresolved business goal placeholders after named baselines and targets are confirmed.",
+    "Complete FR-to-BG traceability after approved SMART business goals exist.",
+    "Keep BRD in draft status until review checklist items are completed."
+  ],
+  "qualityChecks": [
+    "business-problem-defined",
+    "affected-stakeholders-defined",
+    "evidence-and-assumptions-separated",
+    "scope-and-non-goals-defined",
+    "business-rules-defined",
+    "constraints-defined",
+    "risks-defined",
+    "dependencies-defined",
+    "unresolved-questions-defined",
+    "acceptance-criteria-added",
+    "unsupported-metrics-not-invented",
+    "human-review-marked-unchecked"
+  ],
+  "userPreferences": {
+    "detail-level": "concise",
+    "question-style": "structured",
+    "human-review-required": true
+  }
+}

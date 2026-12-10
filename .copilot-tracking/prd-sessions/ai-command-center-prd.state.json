@@ -1,0 +1,85 @@
+{
+  "prdFile": ".copilot-tracking/prd-sessions/ai-command-center-prd.md",
+  "lastAccessed": "2026-12-10T12:03:40+08:00",
+  "currentPhase": "human-review",
+  "questionsAsked": [
+    "target-users",
+    "jobs-to-be-done",
+    "user-journeys",
+    "in-scope-behavior",
+    "out-of-scope-behavior",
+    "functional-requirements",
+    "non-functional-requirements",
+    "data-and-ai-guardrails",
+    "known-failure-cases",
+    "accessibility-needs",
+    "success-metrics",
+    "dependencies",
+    "testable-acceptance-criteria"
+  ],
+  "answeredQuestions": {
+    "target-users": "Portfolio leaders, portfolio managers, project managers, data owners, data stewards, portfolio analysts, product/engineering, security/privacy/legal, and incident/change operators.",
+    "jobs-to-be-done": "Portfolio visibility, traceable risk handling, controlled source refresh, recommendation review, sandboxed scenario comparison, and incident recovery.",
+    "user-journeys": "Source onboarding and refresh, risk to recommendation, what-if scenario, and incident recovery.",
+    "in-scope-behavior": "Approved structured data intake, deterministic calculations, risk detection, bounded AI, D0-D3 routing, sandboxed scenarios, role views, and assurance.",
+    "out-of-scope-behavior": "Autonomous or binding actions, write-back, unapproved AI use, confidential fine-tuning, individual employment decisions, external market research.",
+    "functional-requirements": "FR-001 through FR-011 cover source onboarding, refresh, calculations, AI recommendations, authority routing, simulation, views, evidence, access, and incident response.",
+    "non-functional-requirements": "NFR-001 through NFR-024 cover unresolved performance and load targets plus reliability, security, privacy, scalability, maintainability, observability, accessibility, compatibility, and portability.",
+    "data-and-ai-guardrails": "Owner, purpose, classification, lineage, quality, retention, grounding, authority, evidence, and no-write-back.",
+    "known-failure-cases": "Unowned sources, quality failures, stale or missing data, unsupported AI, authority violations, overrides, failed releases, incidents, and behavior changes.",
+    "accessibility-needs": "No approved conformance level is available; requirements must be added after owner confirmation.",
+    "success-metrics": "No numerical targets invented; metric areas and dependencies are recorded.",
+    "dependencies": "Sources, baselines, named authorities, governance approval, architecture, security/privacy, accessibility, and rollout.",
+    "testable-acceptance-criteria": "AC-001 through AC-012 provide testable conditions for source, quality, AI, authority, simulation, evidence, access, and incident behavior."
+  },
+  "referencesProcessed": [
+    {
+      "file": ".copilot-tracking/research/workshop-input/session-context.md",
+      "status": "analyzed",
+      "keyFindings": "Use case, target roles, evidence boundary, and output roots"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/businesstruth.txt",
+      "status": "analyzed",
+      "keyFindings": "Consolidation, risk detection, recommendations, simulation, and executive dashboard capabilities"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/ai-command-center-context-research.md",
+      "status": "analyzed",
+      "keyFindings": "Evidence-backed product context, guardrails, failure cases, alternatives, and unresolved decisions"
+    },
+    {
+      "file": ".copilot-tracking/brd-sessions/ai-command-center-brd.md",
+      "status": "analyzed",
+      "keyFindings": "Business problem, stakeholders, scope, business rules, constraints, risks, dependencies, and acceptance intent"
+    }
+  ],
+  "nextActions": [
+    "Obtain qualified-human review.",
+    "Approve or revise source, KPI, success-metric, authority, architecture, security, privacy, incident, and accessibility decisions.",
+    "Replace deferred product goals only after baselines and targets are approved.",
+    "Validate FR-to-GOAL traceability after SMART product goals are established.",
+    "Keep the PRD in draft status until the human review checkbox is completed."
+  ],
+  "qualityChecks": [
+    "target-users-defined",
+    "jobs-to-be-done-defined",
+    "user-journeys-defined",
+    "scope-defined",
+    "functional-requirements-defined",
+    "non-functional-requirements-defined",
+    "data-and-ai-guardrails-defined",
+    "known-failure-cases-defined",
+    "accessibility-needs-defined",
+    "success-metrics-disclosed-as-unresolved",
+    "dependencies-defined",
+    "acceptance-criteria-added",
+    "unsupported-metrics-not-invented",
+    "human-review-marked-unchecked"
+  ],
+  "userPreferences": {
+    "detail-level": "concise",
+    "question-style": "structured",
+    "human-review-required": true
+  }
+}
