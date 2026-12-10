@@ -1,0 +1,13 @@
+concepts:
+  - name: Options First Decision
+    description: >-
+      A named approver sees a small set of permitted portfolio options, each with short-term cost, no-action risk, long-term opportunity value, evidence status, and a disposition control.
+    file: options-first-decision.png
+    prompt: >-
+      Create a simple stick-figure line drawing of a named approver comparing four option cards on a plain white background. Show short-term cost and long-term value on each card, minimal lines, black-and-white line art, no shading, no detail.
+  - name: Evidence Aware Tradeoff
+    description: >-
+      A scenario view separates Dynamics 365 opportunity estimates, deterministic calculations, approved evidence, assumptions, and human judgment while comparing read-only decisions.
+    file: evidence-aware-tradeoff.png
+    prompt: >-
+      Create a simple stick-figure line drawing of an approver reviewing a read-only comparison with evidence labels on a plain white background. Use minimal lines, black-and-white line art, no shading, no detail.
