@@ -1,0 +1,164 @@
+{
+  "projectSlug": "ai-command-center",
+  "securityPlanFile": ".copilot-tracking/security-plans/ai-command-center/security-plan.md",
+  "currentPhase": 6,
+  "entryMode": "from-prd",
+  "phaseGates": {
+    "phase1": {
+      "gate": "hard",
+      "confirmedAt": "2026-12-10T17:09:06Z"
+    },
+    "phase2": {
+      "gate": "summary-and-advance"
+    },
+    "phase3": {
+      "gate": "summary-and-advance"
+    },
+    "phase4": {
+      "gate": "hard",
+      "confirmedAt": "2026-12-10T17:30:00Z"
+    },
+    "phase5": {
+      "gate": "summary-and-advance"
+    },
+    "phase6": {
+      "gate": "hard",
+      "confirmedAt": "2026-12-10T17:35:00Z"
+    }
+  },
+  "bucketsCompleted": [
+    "identity/auth",
+    "data",
+    "web/ui/reporting",
+    "messaging",
+    "build/devops",
+    "infrastructure",
+    "ai/ml"
+  ],
+  "standardsMapped": [
+    "identity/auth",
+    "data",
+    "web/ui/reporting",
+    "messaging",
+    "build/devops",
+    "infrastructure",
+    "ai/ml"
+  ],
+  "riskSurfaceStarted": true,
+  "handoffGenerated": {
+    "ado": true,
+    "github": false
+  },
+  "context": {
+    "techStack": [
+      "Azure App Service",
+      "Azure Container Apps",
+      "Azure OpenAI",
+      "Azure Functions",
+      "Azure Logic Apps",
+      "Cosmos DB",
+      "Azure SQL Database",
+      "Entra ID",
+      "Application Insights",
+      "Azure Key Vault",
+      "Azure Pipelines",
+      "Bicep"
+    ],
+    "deploymentModel": "azure-cloud-native",
+    "dataClassification": "restricted",
+    "complianceTargets": [
+      "Internal governance",
+      "Potential SOC2 (if Marketplace P05)",
+      "GDPR/CCPA (project-dependent)"
+    ]
+  },
+  "referencesProcessed": [
+    {
+      "filePath": ".copilot-tracking/prd-sessions/ai-command-center-prd.md",
+      "type": "prd",
+      "processedInPhase": 1,
+      "sourceDescription": "PRD-ACC-001",
+      "status": "processed"
+    },
+    {
+      "filePath": ".copilot-tracking/brd-sessions/ai-command-center-brd.md",
+      "type": "brd",
+      "processedInPhase": 1,
+      "sourceDescription": "BRD-ACC-001",
+      "status": "processed"
+    }
+  ],
+  "nextActions": [
+    "Confirm PRD/BRD scoping and technology stack",
+    "Verify deployment environment and governance",
+    "Clarify incident response authority",
+    "Confirm audit and compliance targets",
+    "Detail data retention and disposal",
+    "Detail grounding validation strategy"
+  ],
+  "disclaimerShownAt": "2026-12-10T17:03:31Z",
+  "noticeLog": [
+    {
+      "noticeType": "session-start-disclaimer",
+      "shownAt": "2026-12-10T17:03:31Z",
+      "source": "disclaimer-language skill / Security Planning section",
+      "details": {}
+    }
+  ],
+  "phase1Assumptions": {
+    "azureInfrastructure": {
+      "subscription": "dedicated",
+      "networkIsolation": "private endpoints for Key Vault, Cosmos DB, OpenAI; NSG restrictions per environment (dev/staging/prod)",
+      "baselineControls": "MCSB Level 2 enforced by Azure Policy"
+    },
+    "incidentResponse": {
+      "owner": "Security Team (CISO + 2 ops)",
+      "escalationPath": "AI incident → Security Team review → auto-escalate if grounding validation fails or LLM unavailable",
+      "failureHandling": "Templated response with 'AI unavailable' flag in audit log"
+    },
+    "auditCompliance": {
+      "mvpTarget": "Internal-only audit",
+      "marketplace_p5": "Design for SOC2 Type II readiness",
+      "logRetention": "90-day audit logs (MVP); 7-year archive (compliance readiness)",
+      "gdpr": "No DPA required (single tenant, internal); design identity controls for multi-region future"
+    },
+    "dataRetention": {
+      "snapshotWindow": "180 days",
+      "cleanup": "TTL auto-cleanup after 180 days",
+      "reviewGate": "Manual review before deletion",
+      "archive": "Encrypted blob storage for 1-year legal hold, then cryptographic deletion",
+      "sourceRemoval": "Historical recommendations marked 'source unavailable'"
+    },
+    "groundingValidation": {
+      "requirement": "Every claim must cite source with line/paragraph reference",
+      "mechanism": "Automated regex match against source; unsupported claims flagged and auto-escalated",
+      "approverGate": "Manual review of claim, source reference, and validation result"
+    },
+    "approvalAuthority": {
+      "d1Approver": "Manager (1 person, TBD)",
+      "d2Approver": "Sponsor (1 person, TBD)",
+      "fallback_d1": "If unavailable >4 hours, escalate to D2",
+      "fallback_d2": "If unavailable >8 hours, escalate to CISO",
+      "tieBreaking": "Policy contradiction → Governance Board (quarterly); urgent → CIO"
+    }
+  },
+  "signingRequested": false,
+  "signingManifestPath": null,
+  "userPreferences": {
+    "autonomyTier": "partial",
+    "diagramStyle": "mermaid"
+  },
+  "raiEnabled": true,
+  "raiScope": "embedded",
+  "raiTier": "standard",
+  "raiRecommendationShown": false,
+  "raiPlannerDispatched": false,
+  "aiComponents": [
+    "Azure OpenAI LLM for grounded recommendations"
+  ],
+  "dataClassificationScheme": "public-taxonomy",
+  "completenessReview": {
+    "status": "PASS",
+    "gaps": []
+  }
+}

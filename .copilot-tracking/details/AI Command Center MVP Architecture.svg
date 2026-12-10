@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1250" viewBox="0 0 1920 1250" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3d4a5c"/></marker><marker id="arrd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a6d00"/></marker><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d5dde8"/></pattern></defs>
+<rect width="1920" height="1250" fill="#f7f9fc"/>
+<rect width="1920" height="1250" fill="url(#dots)" opacity=".6"/>
+<rect x="0" y="0" width="1920" height="96" fill="#ffffff"/><rect x="0" y="96" width="1920" height="1" fill="#dfe5ee"/>
+<rect x="40" y="24" width="48" height="48" rx="10" fill="#0078d4"/>
+<g transform="translate(45,29) scale(0.95)"><path d="M17 4c2 9 5 12 14 14-9 2-12 5-14 14-2-9-5-12-14-14 9-2 12-5 14-14z" fill="#ffffff"/><path d="M32 2c1 4 2 5 6 6-4 1-5 2-6 6-1-4-2-5-6-6 4-1 5-2 6-6z" fill="#ffffff" opacity=".6"/><path d="M31 26c.8 3 1.8 4 5 5-3.2 1-4.2 2-5 5-.8-3-1.8-4-5-5 3.2-1 4.2-2 5-5z" fill="#ffffff" opacity=".6"/></g>
+<text x="104" y="48" font-family="Fira Sans, DM Sans, sans-serif" font-size="26" font-weight="700" fill="#1b1f24" text-anchor="start" letter-spacing="0">AI Command Center MVP — Planned Logical Architecture</text>
+<text x="104" y="75" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Schedule-risk review job · grounded recommendation · human disposition   |   Draft for human review · 2026-12-10 · planned views, not a deployed system</text>
+<rect x="1325" y="28" width="12" height="12" rx="3" fill="#0078d4"/>
+<text x="1343" y="38" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="500" fill="#1b1f24" text-anchor="start" letter-spacing="0">Experience</text>
+<rect x="1515" y="28" width="12" height="12" rx="3" fill="#008575"/>
+<text x="1533" y="38" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="500" fill="#1b1f24" text-anchor="start" letter-spacing="0">P01 Source &amp; access</text>
+<rect x="1705" y="28" width="12" height="12" rx="3" fill="#7a3fc2"/>
+<text x="1723" y="38" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="500" fill="#1b1f24" text-anchor="start" letter-spacing="0">P02 Evidence &amp; AI</text>
+<rect x="1325" y="54" width="12" height="12" rx="3" fill="#c2570c"/>
+<text x="1343" y="64" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="500" fill="#1b1f24" text-anchor="start" letter-spacing="0">P03 Human disposition</text>
+<rect x="1515" y="54" width="12" height="12" rx="3" fill="#243a73"/>
+<text x="1533" y="64" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="500" fill="#1b1f24" text-anchor="start" letter-spacing="0">Persistence</text>
+<rect x="1705" y="54" width="12" height="12" rx="3" fill="#69707a"/>
+<text x="1723" y="64" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="500" fill="#1b1f24" text-anchor="start" letter-spacing="0">External / TBD</text>
+<text x="40" y="150" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="700" fill="#5b6573" text-anchor="start" letter-spacing="1.2">USERS &amp; EXPERIENCE SURFACES</text>
+<text x="1510" y="150" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="700" fill="#5b6573" text-anchor="start" letter-spacing="1.2">AZURE &amp; PLATFORM SERVICES (EXTERNAL)</text>
+<text x="40" y="765" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="700" fill="#5b6573" text-anchor="start" letter-spacing="1.2">DATA SOURCE</text>
+<rect x="380" y="118" width="1080" height="817" rx="14" fill="#ffffff" fill-opacity=".55" stroke="#0078d4" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="398" y="143" font-family="Fira Sans, DM Sans, sans-serif" font-size="13" font-weight="700" fill="#0078d4" text-anchor="start" letter-spacing="1">AI COMMAND CENTER MVP</text>
+<text x="586" y="143" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0" font-style="italic">[Software System] · product boundary · deployment, network and ownership not yet confirmed</text>
+<rect x="400" y="162" width="1048" height="563" rx="10" fill="#f3f7fc" stroke="#8aa9cc" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="414" y="182" font-family="Fira Sans, DM Sans, sans-serif" font-size="13" font-weight="600" fill="#244a77" text-anchor="start" letter-spacing="0">AI Command Center Application</text>
+<text x="612" y="182" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0" font-style="italic">[Container] · logical app · runtime &amp; deployable split TBD</text>
+<path d="M330 265 L418 265" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M420 300 L393 300 L393 445 L332 445" fill="none" stroke="#8a6d00" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#arrd)" stroke-linejoin="round"/>
+<path d="M330 645 L418 645" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M330 845 L520 845 L520 697" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M620 645 L678 645" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M520 315 L520 393" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M620 250 L1198 250" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M620 420 L650 420 L650 198 L1508 198" fill="none" stroke="#ffffff" stroke-width="7"/>
+<path d="M620 420 L650 420 L650 198 L1508 198" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M470 495 L470 562 L740 562 L740 593" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M620 445 L678 445" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M580 495 L580 535 L1000 535 L1000 497" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M880 445 L938 445" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M1140 445 L1198 445" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M1300 395 L1300 317" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M1400 235 L1508 235" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M1400 290 L1430 290 L1430 645 L1402 645" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M1080 495 L1080 556 L1650 556 L1650 507" fill="none" stroke="#ffffff" stroke-width="7"/>
+<path d="M1080 495 L1080 556 L1650 556 L1650 507" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M1200 645 L1142 645" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M910 695 L910 773" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<rect x="42" y="218" width="290" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="40" y="215" width="290" height="100" rx="8" fill="#ffffff" stroke="#0078d4" stroke-width="1.4"/>
+<path d="M48 215h274" stroke="#0078d4" stroke-width="4" stroke-linecap="round"/>
+<rect x="50" y="229" width="46" height="46" rx="8" fill="#e8f2fc"/>
+<g transform="translate(54,233) scale(0.95)"><circle cx="20" cy="13" r="8" fill="#0078d4"/><path d="M4 38c0-9 7-15 16-15s16 6 16 15z" fill="#0078d4"/></g>
+<text x="106" y="245" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Portfolio or</text>
+<text x="106" y="262" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Project Manager</text>
+<text x="52" y="293" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">[Person] Reviews and dispositions an</text>
+<text x="52" y="308" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">approved schedule risk</text>
+<rect x="42" y="398" width="290" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="40" y="395" width="290" height="100" rx="8" fill="#ffffff" stroke="#69707a" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect x="50" y="409" width="46" height="46" rx="8" fill="#f1f2f4"/>
+<g transform="translate(54,413) scale(0.95)"><rect x="3" y="6" width="34" height="28" rx="4" fill="#fff" stroke="#69707a" stroke-width="2.5"/><rect x="3" y="6" width="34" height="7" rx="3" fill="#69707a"/><rect x="8" y="17" width="11" height="12" rx="2" fill="#69707a" opacity=".35"/><rect x="22" y="17" width="10" height="3" rx="1.5" fill="#69707a" opacity=".6"/><rect x="22" y="23" width="10" height="3" rx="1.5" fill="#69707a" opacity=".6"/></g>
+<text x="106" y="425" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Microsoft 365</text>
+<text x="106" y="442" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Surface</text>
+<text x="52" y="473" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Briefing / link touchpoint · integration</text>
+<text x="52" y="488" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">and direction require validation</text>
+<rect x="261.8" y="386" width="60.2" height="18" rx="9" fill="#69707a"/>
+<text x="291.9" y="399" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">OPTIONAL</text>
+<rect x="42" y="598" width="290" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="40" y="595" width="290" height="100" rx="8" fill="#ffffff" stroke="#0078d4" stroke-width="1.4"/>
+<path d="M48 595h274" stroke="#0078d4" stroke-width="4" stroke-linecap="round"/>
+<rect x="50" y="609" width="46" height="46" rx="8" fill="#e8f2fc"/>
+<g transform="translate(54,613) scale(0.95)"><circle cx="17" cy="13" r="8" fill="#0078d4"/><path d="M2 38c0-9 7-15 15-15 4 0 7 1 10 3v12z" fill="#0078d4"/><path d="M30 22l8 3v6c0 4-3 7-8 9-5-2-8-5-8-9v-6z" fill="#fff" stroke="#0078d4" stroke-width="2"/><path d="M26.5 31l2.5 2.5 5-5" stroke="#0078d4" stroke-width="2" fill="none"/></g>
+<text x="106" y="625" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Data Owner or</text>
+<text x="106" y="642" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Steward</text>
+<text x="52" y="673" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">[Person] Approves source purpose</text>
+<text x="52" y="688" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">and refresh</text>
+<rect x="42" y="793" width="290" height="112" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="40" y="790" width="290" height="112" rx="8" fill="#ffffff" stroke="#69707a" stroke-width="1.4"/>
+<path d="M48 790h274" stroke="#69707a" stroke-width="4" stroke-linecap="round"/>
+<rect x="50" y="804" width="46" height="46" rx="8" fill="#f1f2f4"/>
+<g transform="translate(54,808) scale(0.95)"><path d="M8 3h17l9 9v25H8z" fill="#fff" stroke="#69707a" stroke-width="2.5"/><path d="M25 3v9h9" fill="none" stroke="#69707a" stroke-width="2.5"/><rect x="12" y="17" width="5" height="4" fill="#69707a"/><rect x="19" y="17" width="11" height="4" fill="#69707a" opacity=".5"/><rect x="12" y="24" width="5" height="4" fill="#69707a"/><rect x="19" y="24" width="8" height="4" fill="#69707a" opacity=".5"/><rect x="12" y="31" width="5" height="3" fill="#69707a"/></g>
+<text x="106" y="820" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Approved Project</text>
+<text x="106" y="837" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Schedule Source</text>
+<text x="52" y="868" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Snapshot only · no write-back</text>
+<text x="52" y="883" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Exact system, owner, connector TBD</text>
+<rect x="293.8" y="781" width="28.200000000000003" height="18" rx="9" fill="#69707a"/>
+<text x="307.9" y="794" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">TBD</text>
+<rect x="422" y="218" width="200" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="420" y="215" width="200" height="100" rx="8" fill="#ffffff" stroke="#0078d4" stroke-width="1.4"/>
+<path d="M428 215h184" stroke="#0078d4" stroke-width="4" stroke-linecap="round"/>
+<rect x="430" y="229" width="46" height="46" rx="8" fill="#e8f2fc"/>
+<g transform="translate(434,233) scale(0.95)"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f6cbd"/><stop offset=".55" stop-color="#14a3a8"/><stop offset="1" stop-color="#8a4fd8"/></linearGradient></defs><path d="M6 5h28a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H17l-8 7v-7H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z" fill="url(#cg)"/><path d="M20 9c1 5 3 7 8 8-5 1-7 3-8 8-1-5-3-7-8-8 5-1 7-3 8-8z" fill="#fff"/></g>
+<text x="486" y="245" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Portfolio Review</text>
+<text x="486" y="262" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Experience</text>
+<text x="432" y="293" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Copilot-style UX: evidence,</text>
+<text x="432" y="308" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">uncertainty, disposition states</text>
+<rect x="422" y="398" width="200" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="420" y="395" width="200" height="100" rx="8" fill="#ffffff" stroke="#008575" stroke-width="1.4"/>
+<path d="M428 395h184" stroke="#008575" stroke-width="4" stroke-linecap="round"/>
+<rect x="430" y="409" width="46" height="46" rx="8" fill="#e3f4f1"/>
+<g transform="translate(434,413) scale(0.95)"><circle cx="16" cy="16" r="11" fill="none" stroke="#008575" stroke-width="4"/><path d="M24 24l11 11" stroke="#008575" stroke-width="5" stroke-linecap="round"/><rect x="10" y="15" width="12" height="9" rx="2" fill="#008575"/><path d="M12.5 15v-3a3.5 3.5 0 0 1 7 0v3" stroke="#008575" stroke-width="2.2" fill="none"/></g>
+<text x="486" y="425" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Permission-Aware</text>
+<text x="486" y="442" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Retrieval</text>
+<text x="432" y="473" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Returns only evidence</text>
+<text x="432" y="488" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">authorized for the caller</text>
+<rect x="583.8" y="386" width="28.200000000000003" height="18" rx="9" fill="#008575"/>
+<text x="597.9" y="399" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">P01</text>
+<rect x="422" y="598" width="200" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="420" y="595" width="200" height="100" rx="8" fill="#ffffff" stroke="#008575" stroke-width="1.4"/>
+<path d="M428 595h184" stroke="#008575" stroke-width="4" stroke-linecap="round"/>
+<rect x="430" y="609" width="46" height="46" rx="8" fill="#e3f4f1"/>
+<g transform="translate(434,613) scale(0.95)"><path d="M3 6h34l-13 15v12l-8 4V21z" fill="#008575"/><circle cx="31" cy="30" r="8" fill="#fff" stroke="#008575" stroke-width="2.5"/><path d="M27.5 30l2.5 2.5 4.5-5" stroke="#008575" stroke-width="2.5" fill="none"/></g>
+<text x="486" y="625" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Source Contract &amp;</text>
+<text x="486" y="642" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Snapshot Intake</text>
+<text x="432" y="673" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Validates snapshots;</text>
+<text x="432" y="688" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">quarantines blocking failures</text>
+<rect x="583.8" y="586" width="28.200000000000003" height="18" rx="9" fill="#008575"/>
+<text x="597.9" y="599" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">P01</text>
+<rect x="682" y="398" width="200" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="680" y="395" width="200" height="100" rx="8" fill="#ffffff" stroke="#7a3fc2" stroke-width="1.4"/>
+<path d="M688 395h184" stroke="#7a3fc2" stroke-width="4" stroke-linecap="round"/>
+<rect x="690" y="409" width="46" height="46" rx="8" fill="#f1eafb"/>
+<g transform="translate(694,413) scale(0.95)"><rect x="4" y="3" width="32" height="34" rx="4" fill="#7a3fc2"/><rect x="9" y="8" width="22" height="8" rx="1.5" fill="#fff"/><rect x="9" y="20" width="6" height="5" rx="1" fill="#fff" opacity=".85"/><rect x="9" y="27" width="6" height="5" rx="1" fill="#fff" opacity=".85"/><rect x="17" y="20" width="6" height="5" rx="1" fill="#fff" opacity=".85"/><rect x="17" y="27" width="6" height="5" rx="1" fill="#fff" opacity=".85"/><rect x="25" y="20" width="6" height="5" rx="1" fill="#fff" opacity=".85"/><rect x="25" y="27" width="6" height="5" rx="1" fill="#fff" opacity=".85"/></g>
+<text x="746" y="425" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Deterministic</text>
+<text x="746" y="442" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Risk Engine</text>
+<text x="692" y="473" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Versioned schedule-risk</text>
+<text x="692" y="488" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">rules; no AI in the math</text>
+<rect x="843.8" y="386" width="28.200000000000003" height="18" rx="9" fill="#7a3fc2"/>
+<text x="857.9" y="399" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">P02</text>
+<rect x="942" y="398" width="200" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="940" y="395" width="200" height="100" rx="8" fill="#ffffff" stroke="#7a3fc2" stroke-width="1.4"/>
+<path d="M948 395h184" stroke="#7a3fc2" stroke-width="4" stroke-linecap="round"/>
+<rect x="950" y="409" width="46" height="46" rx="8" fill="#f1eafb"/>
+<g transform="translate(954,413) scale(0.95)"><path d="M17 4c2 9 5 12 14 14-9 2-12 5-14 14-2-9-5-12-14-14 9-2 12-5 14-14z" fill="#7a3fc2"/><path d="M32 2c1 4 2 5 6 6-4 1-5 2-6 6-1-4-2-5-6-6 4-1 5-2 6-6z" fill="#7a3fc2" opacity=".6"/><path d="M31 26c.8 3 1.8 4 5 5-3.2 1-4.2 2-5 5-.8-3-1.8-4-5-5 3.2-1 4.2-2 5-5z" fill="#7a3fc2" opacity=".6"/></g>
+<text x="1006" y="425" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Grounded Rec.</text>
+<text x="1006" y="442" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Generator</text>
+<text x="952" y="473" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Drafts from approved</text>
+<text x="952" y="488" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">evidence + calculations</text>
+<rect x="1103.8" y="386" width="28.200000000000003" height="18" rx="9" fill="#7a3fc2"/>
+<text x="1117.9" y="399" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">P02</text>
+<rect x="1202" y="398" width="200" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="1200" y="395" width="200" height="100" rx="8" fill="#ffffff" stroke="#7a3fc2" stroke-width="1.4"/>
+<path d="M1208 395h184" stroke="#7a3fc2" stroke-width="4" stroke-linecap="round"/>
+<rect x="1210" y="409" width="46" height="46" rx="8" fill="#f1eafb"/>
+<g transform="translate(1214,413) scale(0.95)"><path d="M20 2l16 6v11c0 9-7 16-16 19C11 35 4 28 4 19V8z" fill="#7a3fc2"/><path d="M12.5 20l5 5 10-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1266" y="425" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Grounding</text>
+<text x="1266" y="442" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Validator</text>
+<text x="1212" y="473" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Rejects unsupported or</text>
+<text x="1212" y="488" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">out-of-authority claims</text>
+<rect x="1363.8" y="386" width="28.200000000000003" height="18" rx="9" fill="#7a3fc2"/>
+<text x="1377.9" y="399" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">P02</text>
+<rect x="1202" y="218" width="200" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="1200" y="215" width="200" height="100" rx="8" fill="#ffffff" stroke="#c2570c" stroke-width="1.4"/>
+<path d="M1208 215h184" stroke="#c2570c" stroke-width="4" stroke-linecap="round"/>
+<rect x="1210" y="229" width="46" height="46" rx="8" fill="#fdf0e6"/>
+<g transform="translate(1214,233) scale(0.95)"><circle cx="7" cy="20" r="5" fill="#c2570c"/><circle cx="33" cy="6" r="4.5" fill="#c2570c"/><circle cx="33" cy="20" r="4.5" fill="#c2570c"/><circle cx="33" cy="34" r="4.5" fill="#fff" stroke="#c2570c" stroke-width="2.5"/><path d="M11 20h18M12 18c6-10 10-12 17-12M12 22c6 10 10 12 17 12" stroke="#c2570c" stroke-width="2.6" fill="none"/><path d="M30 31l6 6M36 31l-6 6" stroke="#c2570c" stroke-width="2"/></g>
+<text x="1266" y="245" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Disposition</text>
+<text x="1266" y="262" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Router</text>
+<text x="1212" y="293" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Routes D0–D2 to authority;</text>
+<text x="1212" y="308" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">blocks D3 execution</text>
+<rect x="1363.8" y="206" width="28.200000000000003" height="18" rx="9" fill="#c2570c"/>
+<text x="1377.9" y="219" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">P03</text>
+<rect x="1202" y="598" width="200" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="1200" y="595" width="200" height="100" rx="8" fill="#ffffff" stroke="#c2570c" stroke-width="1.4"/>
+<path d="M1208 595h184" stroke="#c2570c" stroke-width="4" stroke-linecap="round"/>
+<rect x="1210" y="609" width="46" height="46" rx="8" fill="#fdf0e6"/>
+<g transform="translate(1214,613) scale(0.95)"><rect x="6" y="5" width="28" height="33" rx="3" fill="#fff" stroke="#c2570c" stroke-width="2.5"/><rect x="13" y="2" width="14" height="7" rx="2" fill="#c2570c"/><circle cx="12" cy="17" r="1.8" fill="#c2570c"/><rect x="16" y="15.5" width="13" height="3" rx="1.5" fill="#c2570c" opacity=".7"/><circle cx="12" cy="24" r="1.8" fill="#c2570c"/><rect x="16" y="22.5" width="13" height="3" rx="1.5" fill="#c2570c" opacity=".7"/><circle cx="12" cy="31" r="1.8" fill="#c2570c"/><rect x="16" y="29.5" width="13" height="3" rx="1.5" fill="#c2570c" opacity=".7"/></g>
+<text x="1266" y="625" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Decision &amp; Audit</text>
+<text x="1266" y="642" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Recorder</text>
+<text x="1212" y="673" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Reviewer, rationale,</text>
+<text x="1212" y="688" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">evidence version, disposition</text>
+<rect x="1363.8" y="586" width="28.200000000000003" height="18" rx="9" fill="#c2570c"/>
+<text x="1377.9" y="599" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="0.3">P03</text>
+<rect x="682" y="598" width="460" height="100" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="680" y="595" width="460" height="100" rx="8" fill="#ffffff" stroke="#243a73" stroke-width="1.4"/>
+<path d="M688 595h444" stroke="#243a73" stroke-width="4" stroke-linecap="round"/>
+<rect x="690" y="609" width="46" height="46" rx="8" fill="#e7ebf5"/>
+<g transform="translate(694,613) scale(0.95)"><ellipse cx="20" cy="8" rx="15" ry="5" fill="#243a73"/><path d="M5 8v8c0 3 7 5 15 5s15-2 15-5V8" fill="#243a73" opacity=".75"/><path d="M5 19v8c0 3 7 5 15 5s15-2 15-5v-8c0 3-7 5-15 5S5 22 5 19z" fill="#243a73" opacity=".55"/><path d="M26 30l6 6 6-6" stroke="#243a73" stroke-width="2.5" fill="none"/><path d="M32 22v14" stroke="#243a73" stroke-width="2.5"/></g>
+<text x="746" y="634" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Snapshot &amp; Decision Persistence</text>
+<text x="692" y="673" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">[Component] Reads approved snapshots; writes snapshots, quarantine state,</text>
+<text x="692" y="688" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">decision and audit records · implementation TBD</text>
+<path d="M760 790 v92 a150.0 16 0 0 0 300 0 v-92" fill="#ffffff" stroke="#243a73" stroke-width="1.5"/>
+<ellipse cx="910.0" cy="790" rx="150.0" ry="16" fill="#e7ebf5" stroke="#243a73" stroke-width="1.5"/>
+<rect x="774" y="814" width="40" height="40" rx="8" fill="#e7ebf5"/>
+<g transform="translate(777,817) scale(0.85)"><ellipse cx="20" cy="8" rx="15" ry="5" fill="#243a73"/><path d="M5 8v24c0 3 7 5 15 5s15-2 15-5V8c0 3-7 5-15 5S5 11 5 8z" fill="#243a73" opacity=".7"/><path d="M5 17c0 3 7 5 15 5s15-2 15-5M5 25c0 3 7 5 15 5s15-2 15-5" stroke="#fff" stroke-width="1.5" fill="none"/></g>
+<text x="826" y="832" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Snapshot and Decision Store</text>
+<text x="826" y="849" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">[Container] versioned snapshots,</text>
+<text x="826" y="864" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">decision &amp; audit records</text>
+<text x="826" y="882" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="600" fill="#8a6d00" text-anchor="start" letter-spacing="0">Persistence technology TBD</text>
+<rect x="1512" y="168" width="370" height="130" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="1510" y="165" width="370" height="130" rx="8" fill="#ffffff" stroke="#69707a" stroke-width="1.4"/>
+<path d="M1518 165h354" stroke="#69707a" stroke-width="4" stroke-linecap="round"/>
+<rect x="1520" y="179" width="46" height="46" rx="8" fill="#f1f2f4"/>
+<g transform="translate(1524,183) scale(0.95)"><rect x="2" y="8" width="30" height="22" rx="3" fill="#69707a"/><circle cx="11" cy="17" r="4" fill="#fff"/><path d="M5 27c1-4 3-5 6-5s5 1 6 5z" fill="#fff"/><rect x="19" y="14" width="9" height="2.5" rx="1.2" fill="#fff"/><rect x="19" y="20" width="7" height="2.5" rx="1.2" fill="#fff"/><circle cx="31" cy="30" r="6" fill="#fff" stroke="#69707a" stroke-width="2.5"/><path d="M35 34l4 4" stroke="#69707a" stroke-width="3"/></g>
+<text x="1576" y="204" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Organization Identity Provider</text>
+<text x="1522" y="243" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Least-privilege caller and approver checks.</text>
+<text x="1522" y="258" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Provider and authentication flow TBD.</text>
+<rect x="1522" y="156" width="182.6" height="18" rx="9" fill="#fff4ce" stroke="#b58a00" stroke-width="1"/>
+<text x="1613.3" y="169" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#6b5200" text-anchor="middle" letter-spacing="0.3">PROPOSED: MICROSOFT ENTRA ID</text>
+<rect x="1512" y="388" width="370" height="122" rx="8" fill="#0b1f3a" opacity=".06"/>
+<rect x="1510" y="385" width="370" height="122" rx="8" fill="#ffffff" stroke="#69707a" stroke-width="1.4"/>
+<path d="M1518 385h354" stroke="#69707a" stroke-width="4" stroke-linecap="round"/>
+<rect x="1520" y="399" width="46" height="46" rx="8" fill="#f1f2f4"/>
+<g transform="translate(1524,403) scale(0.95)"><path d="M20 2l16 9v18l-16 9-16-9V11z" fill="#69707a"/><g stroke="#fff" stroke-width="1.6"><path d="M13 14l7 6 7-6M13 26l7-6 7 6M20 9v22"/></g><circle cx="13" cy="14" r="2.4" fill="#fff"/><circle cx="27" cy="14" r="2.4" fill="#fff"/><circle cx="13" cy="26" r="2.4" fill="#fff"/><circle cx="27" cy="26" r="2.4" fill="#fff"/><circle cx="20" cy="9" r="2.4" fill="#fff"/><circle cx="20" cy="31" r="2.4" fill="#fff"/><circle cx="20" cy="20" r="2.4" fill="#fff"/></g>
+<text x="1576" y="424" font-family="Fira Sans, DM Sans, sans-serif" font-size="14" font-weight="600" fill="#1b1f24" text-anchor="start" letter-spacing="0">Foundation Model Service</text>
+<text x="1522" y="463" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Grounded recommendation drafting only.</text>
+<text x="1522" y="478" font-family="Fira Sans, DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">Provider and request contract TBD.</text>
+<rect x="1522" y="376" width="145.4" height="18" rx="9" fill="#fff4ce" stroke="#b58a00" stroke-width="1"/>
+<text x="1594.7" y="389" font-family="Fira Sans, DM Sans, sans-serif" font-size="10.5" font-weight="600" fill="#6b5200" text-anchor="middle" letter-spacing="0.3">PROPOSED: AZURE OPENAI</text>
+<rect x="1510" y="600" width="370" height="335" rx="10" fill="#ffffff" stroke="#c9d3e0"/>
+<text x="1528" y="630" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="700" fill="#a4262c" text-anchor="start" letter-spacing="1">MVP GUARDRAILS &amp; BOUNDARIES</text>
+<circle cx="1534" cy="654" r="3.5" fill="#a4262c"/>
+<text x="1546" y="658" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1b1f24" text-anchor="start" letter-spacing="0">No write-back</text>
+<text x="1546" y="674" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">to the schedule source (prohibited by default).</text>
+<circle cx="1534" cy="692" r="3.5" fill="#a4262c"/>
+<text x="1546" y="696" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1b1f24" text-anchor="start" letter-spacing="0">D3 actions blocked</text>
+<text x="1546" y="712" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">— routed to a separate authorized process.</text>
+<circle cx="1534" cy="730" r="3.5" fill="#a4262c"/>
+<text x="1546" y="734" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1b1f24" text-anchor="start" letter-spacing="0">Missing / conflicting data</text>
+<text x="1546" y="750" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">stays visible; never zero or Green.</text>
+<circle cx="1534" cy="768" r="3.5" fill="#a4262c"/>
+<text x="1546" y="772" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1b1f24" text-anchor="start" letter-spacing="0">No unauthorized evidence</text>
+<text x="1546" y="788" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">reaches the response layer.</text>
+<circle cx="1534" cy="806" r="3.5" fill="#a4262c"/>
+<text x="1546" y="810" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1b1f24" text-anchor="start" letter-spacing="0">Network &amp; deployment</text>
+<text x="1546" y="826" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">not drawn: no confirmed VNet, private</text>
+<text x="1546" y="842" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">endpoint, subscription, region or topology.</text>
+<circle cx="1534" cy="860" r="3.5" fill="#a4262c"/>
+<text x="1546" y="864" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="700" fill="#1b1f24" text-anchor="start" letter-spacing="0">P04 pilot · P05 readiness</text>
+<text x="1546" y="880" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">are release activities, not runtime</text>
+<text x="1546" y="896" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0">components. No Store/Marketplace publishing.</text>
+<circle cx="372" cy="265" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="372" y="269" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">1</text>
+<circle cx="372" cy="645" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="372" y="649" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="430" cy="845" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="430" y="849" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="649" cy="645" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="649" y="649" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">4</text>
+<circle cx="520" cy="355" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="520" y="359" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="1080" cy="198" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="1080" y="202" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">6</text>
+<circle cx="605" cy="562" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="605" y="566" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">7</text>
+<circle cx="649" cy="445" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="649" y="449" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">8</text>
+<circle cx="790" cy="535" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="790" y="539" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">9</text>
+<circle cx="909" cy="445" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="909" y="449" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">10</text>
+<circle cx="1360" cy="556" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="1360" y="560" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">11</text>
+<circle cx="1169" cy="445" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="1169" y="449" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">12</text>
+<circle cx="1300" cy="356" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="1300" y="360" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">13</text>
+<circle cx="900" cy="250" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="900" y="254" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">14</text>
+<circle cx="1455" cy="235" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="1455" y="239" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">15</text>
+<circle cx="1430" cy="470" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="1430" y="474" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">16</text>
+<circle cx="1171" cy="645" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="1171" y="649" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">17</text>
+<circle cx="910" cy="740" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="910" y="744" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">18</text>
+<circle cx="362" cy="445" r="11" fill="#8a6d00" stroke="#fff" stroke-width="2"/>
+<text x="362" y="449" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="40" y="960" width="1420" height="262" rx="10" fill="#ffffff" stroke="#c9d3e0"/>
+<text x="58" y="988" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="700" fill="#5b6573" text-anchor="start" letter-spacing="1">NUMBERED FLOWS (planned; solid = documented, dashed = assumption)</text>
+<circle cx="62" cy="1016" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="62" y="1020" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">1</text>
+<text x="80" y="1020" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Manager reviews evidence and submits a disposition</text>
+<circle cx="62" cy="1043" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="62" y="1047" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">2</text>
+<text x="80" y="1047" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Steward submits source approval or refresh details</text>
+<circle cx="62" cy="1070" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="62" y="1074" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">3</text>
+<text x="80" y="1074" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Source provides approved schedule snapshot (connector TBD)</text>
+<circle cx="62" cy="1097" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="62" y="1101" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">4</text>
+<text x="80" y="1101" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Intake persists accepted snapshots and quarantine state</text>
+<circle cx="62" cy="1124" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="62" y="1128" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">5</text>
+<text x="80" y="1128" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Review Experience requests an authorized risk review</text>
+<circle cx="62" cy="1151" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="62" y="1155" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">6</text>
+<text x="80" y="1155" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Retrieval checks caller permissions with identity provider</text>
+<circle cx="62" cy="1178" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="62" y="1182" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">7</text>
+<text x="80" y="1182" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Retrieval reads approved snapshots</text>
+<circle cx="530" cy="1016" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="530" y="1020" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">8</text>
+<text x="548" y="1020" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Retrieval supplies approved inputs to the risk engine</text>
+<circle cx="530" cy="1043" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="530" y="1047" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">9</text>
+<text x="548" y="1047" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Retrieval supplies authorized facts and citations</text>
+<circle cx="530" cy="1070" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="530" y="1074" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">10</text>
+<text x="548" y="1074" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Risk engine provides versioned calculation evidence</text>
+<circle cx="530" cy="1097" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="530" y="1101" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">11</text>
+<text x="548" y="1101" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Generator requests grounded drafting (provider TBD)</text>
+<circle cx="530" cy="1124" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="530" y="1128" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">12</text>
+<text x="548" y="1128" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Draft submitted for evidence validation</text>
+<circle cx="530" cy="1151" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="530" y="1155" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">13</text>
+<text x="548" y="1155" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Validator passes validated draft or failure state</text>
+<circle cx="530" cy="1178" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="530" y="1182" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">14</text>
+<text x="548" y="1182" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Review Experience submits a proposed disposition</text>
+<circle cx="998" cy="1016" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="998" y="1020" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">15</text>
+<text x="1016" y="1020" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Router revalidates approver identity</text>
+<circle cx="998" cy="1043" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="998" y="1047" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">16</text>
+<text x="1016" y="1047" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Router records the disposition</text>
+<circle cx="998" cy="1070" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="998" y="1074" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">17</text>
+<text x="1016" y="1074" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Recorder persists decision and audit records</text>
+<circle cx="998" cy="1097" r="11" fill="#1b2a41" stroke="#fff" stroke-width="2"/>
+<text x="998" y="1101" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">18</text>
+<text x="1016" y="1101" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Persistence reads/writes snapshots and decision records</text>
+<circle cx="998" cy="1124" r="11" fill="#8a6d00" stroke="#fff" stroke-width="2"/>
+<text x="998" y="1128" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">19</text>
+<text x="1016" y="1128" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0" font-style="italic">May provide a reviewed briefing or link to Microsoft 365</text>
+<rect x="1510" y="960" width="370" height="262" rx="10" fill="#ffffff" stroke="#c9d3e0"/>
+<text x="1528" y="988" font-family="Fira Sans, DM Sans, sans-serif" font-size="12" font-weight="700" fill="#5b6573" text-anchor="start" letter-spacing="1">LEGEND</text>
+<path d="M1530 1016 L1590 1016" fill="none" stroke="#3d4a5c" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<text x="1602" y="1020" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Documented planned flow</text>
+<path d="M1530 1044 L1590 1044" fill="none" stroke="#8a6d00" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#arrd)" stroke-linejoin="round"/>
+<text x="1602" y="1048" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Optional / assumed flow (not approved)</text>
+<rect x="1530" y="1062" width="60" height="24" rx="5" fill="none" stroke="#0078d4" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="1602" y="1079" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Logical boundary (system / container)</text>
+<rect x="1530" y="1098" width="60" height="18" rx="9" fill="#fff4ce" stroke="#b58a00"/>
+<text x="1560" y="1111" font-family="Fira Sans, DM Sans, sans-serif" font-size="9.5" font-weight="700" fill="#6b5200" text-anchor="middle" letter-spacing="0">PROPOSED</text>
+<text x="1602" y="1112" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Recommended, not a confirmed integration</text>
+<rect x="1544" y="1128" width="34" height="18" rx="9" fill="#69707a"/>
+<text x="1561" y="1141" font-family="Fira Sans, DM Sans, sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0">TBD</text>
+<text x="1602" y="1142" font-family="Fira Sans, DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#1b1f24" text-anchor="start" letter-spacing="0">Undecided: owner / technology / contract</text>
+<text x="1528" y="1174" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0" font-style="italic">Icons are original Azure-style glyphs; official Azure</text>
+<text x="1528" y="1190" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0" font-style="italic">Architecture Icons can be swapped in. Source: C4 views</text>
+<text x="1528" y="1206" font-family="Fira Sans, DM Sans, sans-serif" font-size="11" font-weight="400" fill="#5b6573" text-anchor="start" letter-spacing="0" font-style="italic">in the 2026-12-10 architecture diagram and MVP plan.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5YzM1M2QyNi03MDlmLTQwZWUtOTNmOC03YzMxZDgyNWJmYzcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaF2SWLL6eV4VjlYg6GyfNyMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5MzI2YmI5Zi05MWJmLTQxN2QtYTJlZC03ZTMxNzIwZTY1NGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNowkdUjxXYtroKl0rtggvw6gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggURPdTgqLDgqhe68bJC21kgx2MPZi6eHhxqW2XKnajgukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDXcdFniZtyENgCShUE4nhIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHpESW0hew9qFmQDj3t+Fc5KieYGbsaLSoYNxdHZTh6ZZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GdH9Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjljMzUzZDI2LTcwOWYtNDBlZS05M2Y4LTdjMzFkODI1YmZjNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjI2ZGQ5YjZkLTA5NDItNDMxNi1iMGI2LTIxZDEyYmEyZTEwMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBRE91OCosOCqF7rxskLbWSDHYw9mLp4eHGpbZcqdqOC6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyhXEXZhBtuVH75+admpfzG3aKy4VaFRCV3mWoEfJB4GiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggp9MKdO4dYwBS8UFTTe6JehKg0INb5yzUSoQWFDHcou10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCUp0YTqAnSZW1jTljSLDaehcILz+hJ1jrECnmCEAymgXWMq0lgliubnGTbzGMgDKP3sdCjll0IDn5ncSQwuqsc=</c2pa:manifest></metadata></svg>
