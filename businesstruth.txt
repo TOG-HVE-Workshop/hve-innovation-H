@@ -1,0 +1,34 @@
+Build an intelligent application that can:
+
+Consolidate project information
+
+Project schedules, budgets, milestones, resources, and risks.
+Import information from Excel or other structured sources.
+
+Automatically identify project risks
+
+Detect schedule slippage.
+Identify budget overruns.
+Flag resource overallocation.
+Identify dependencies affecting multiple projects.
+
+Generate AI-driven recommendations
+
+Explain why a project is at risk.
+Recommend corrective actions.
+Assess potential business impact.
+Prioritize interventions.
+
+Simulate business decisions
+
+What happens if a resource is reassigned?
+What if a milestone is delayed by two weeks?
+What if the project budget increases by 10%?
+How will these decisions affect the overall portfolio?
+
+Provide an executive dashboard
+
+Portfolio health and risk exposure.
+Financial performance.
+Resource utilization.
+AI-generated executive summaries.
